@@ -1,2 +1,3 @@
-# ranko-rezek
-Osobna stranica Ranka Režeka
+# Ranko Režek
+
+Osobna stranica, ranko-rezek.from.hr
